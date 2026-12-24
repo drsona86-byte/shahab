@@ -1,0 +1,1098 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Md. Shahab Uddin Sona | Dental Technologist, Head of Department &amp; Leader</title>
+
+    <!-- Google Fonts: Plus Jakarta Sans, Inter & Playfair Display -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', '"Inter"', 'sans-serif'],
+                        serif: ['"Playfair Display"', 'Georgia', 'serif'],
+                    },
+                    colors: {
+                        obsidian: '#09090B',
+                        porcelain: '#FAFAFA',
+                        champagne: '#D4AF37',
+                    },
+                    boxShadow: {
+                        'luxury': '0 24px 60px -15px rgba(0, 0, 0, 0.35)',
+                        'glow-teal': '0 0 40px -10px rgba(20, 184, 166, 0.35)',
+                        'glow-gold': '0 0 40px -10px rgba(212, 175, 55, 0.3)',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: transparent; }
+        ::-webkit-scrollbar-thumb { background: rgba(13, 148, 136, 0.5); border-radius: 999px; }
+        ::-webkit-scrollbar-thumb:hover { background: rgba(13, 148, 136, 0.8); }
+
+        .mesh-bg-dark {
+            background-image:
+                radial-gradient(at 15% 15%, rgba(13, 148, 136, 0.16) 0px, transparent 50%),
+                radial-gradient(at 85% 20%, rgba(212, 175, 55, 0.12) 0px, transparent 45%),
+                radial-gradient(at 50% 85%, rgba(15, 118, 110, 0.12) 0px, transparent 55%);
+        }
+        .mesh-bg-light {
+            background-image:
+                radial-gradient(at 15% 15%, rgba(13, 148, 136, 0.09) 0px, transparent 50%),
+                radial-gradient(at 85% 20%, rgba(212, 175, 55, 0.08) 0px, transparent 45%);
+        }
+        .glass-panel {
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
+        }
+        .reveal {
+            opacity: 0;
+            transform: translateY(22px);
+            transition: opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1), transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .luxury-card {
+            transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.3s ease, box-shadow 0.3s ease;
+        }
+        .luxury-card:hover {
+            transform: translateY(-4px);
+        }
+    </style>
+</head>
+<body class="bg-porcelain text-slate-900 dark:bg-obsidian dark:text-slate-100 transition-colors duration-300 antialiased overflow-x-hidden selection:bg-teal-500 selection:text-white">
+
+    <!-- ========================================== -->
+    <!-- 1. STICKY GLASSMORPHISM HEADER & NAV       -->
+    <!-- ========================================== -->
+    <header class="fixed top-3 left-0 right-0 z-50 px-3 sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto rounded-2xl bg-white/80 dark:bg-zinc-900/80 glass-panel border border-slate-200/80 dark:border-white/10 shadow-lg">
+            <div class="flex items-center justify-between h-16 px-4 sm:px-6">
+                <!-- Brand -->
+                <a href="#home" class="flex items-center gap-3 group shrink-0">
+                    <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-teal-600 to-emerald-500 flex items-center justify-center text-white font-bold text-sm shadow-glow-teal group-hover:scale-105 transition-transform">
+                        MS
+                    </div>
+                    <span id="nav-brand-name" class="font-bold text-sm sm:text-base tracking-tight text-slate-900 dark:text-white">
+                        Md. Shahab Uddin Sona
+                    </span>
+                </a>
+
+                <!-- Desktop Full Menu (Surgery removed per request) -->
+                <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-slate-600 dark:text-zinc-300">
+                    <a href="#home" class="hover:text-teal-600 dark:hover:text-teal-400 transition-colors">Home</a>
+                    <a href="#about" class="hover:text-teal-600 dark:hover:text-teal-400 transition-colors">About</a>
+                    <a href="#expertise" class="hover:text-teal-600 dark:hover:text-teal-400 transition-colors">Expertise</a>
+                    <a href="#leadership" class="hover:text-teal-600 dark:hover:text-teal-400 transition-colors">Leadership</a>
+                    <a href="#media" class="hover:text-teal-600 dark:hover:text-teal-400 transition-colors">Media</a>
+                    <a href="#contact" class="hover:text-teal-600 dark:hover:text-teal-400 transition-colors">Contact</a>
+                </nav>
+
+                <!-- Right Controls: Theme Toggle + Admin Lock + Mobile Menu -->
+                <div class="flex items-center gap-2">
+                    <button id="theme-toggle" aria-label="Toggle dark/light mode" title="Quick Theme Toggle" class="p-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 dark:bg-zinc-800 dark:hover:bg-zinc-700 text-slate-700 dark:text-champagne transition-colors">
+                        <i id="theme-icon" data-lucide="sun" class="w-4 h-4"></i>
+                    </button>
+                    <button id="admin-open-btn" aria-label="Open Admin & Settings Panel" title="Admin &amp; Settings" class="inline-flex items-center gap-1.5 px-3 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 dark:bg-zinc-800 dark:hover:bg-zinc-700 text-slate-700 dark:text-zinc-200 text-xs font-semibold transition-colors">
+                        <i data-lucide="lock" class="w-3.5 h-3.5 text-teal-600 dark:text-teal-400"></i>
+                        <span class="hidden sm:inline">Admin</span>
+                    </button>
+                    <button id="mobile-menu-btn" aria-label="Toggle menu" class="lg:hidden p-2.5 rounded-xl bg-slate-100 dark:bg-zinc-800 text-slate-700 dark:text-zinc-200">
+                        <i data-lucide="menu" class="w-4 h-4"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Mobile Drawer -->
+            <div id="mobile-menu" class="hidden lg:hidden border-t border-slate-200/70 dark:border-white/10 px-4 py-4 space-y-1.5">
+                <a href="#home" class="block px-3 py-2 rounded-lg text-sm font-medium hover:bg-slate-100 dark:hover:bg-zinc-800">Home</a>
+                <a href="#about" class="block px-3 py-2 rounded-lg text-sm font-medium hover:bg-slate-100 dark:hover:bg-zinc-800">About</a>
+                <a href="#expertise" class="block px-3 py-2 rounded-lg text-sm font-medium hover:bg-slate-100 dark:hover:bg-zinc-800">Expertise</a>
+                <a href="#leadership" class="block px-3 py-2 rounded-lg text-sm font-medium hover:bg-slate-100 dark:hover:bg-zinc-800">Leadership</a>
+                <a href="#media" class="block px-3 py-2 rounded-lg text-sm font-medium hover:bg-slate-100 dark:hover:bg-zinc-800">Media</a>
+                <a href="#contact" class="block px-3 py-2.5 rounded-xl bg-teal-600 text-white text-sm font-semibold text-center mt-2">Contact &amp; Appointment</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- ========================================== -->
+        <!-- 2. HERO SECTION                            -->
+        <!-- ========================================== -->
+        <section id="home" class="relative min-h-screen flex items-center pt-28 pb-20 mesh-bg-light dark:mesh-bg-dark overflow-hidden">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+                    <!-- Left Copy -->
+                    <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/80 dark:bg-zinc-900/80 border border-slate-200 dark:border-white/10 shadow-sm text-xs font-semibold text-slate-700 dark:text-zinc-300">
+                            <span class="w-2 h-2 rounded-full bg-teal-500 animate-pulse"></span>
+                            Head of the Department (Dental Technology), City Medical Institute, Khulna
+                        </div>
+
+                        <div>
+                            <h1 id="hero-name" class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[1.08] text-slate-900 dark:text-white">
+                                Md. Shahab Uddin <span class="font-serif italic font-semibold text-transparent bg-clip-text bg-gradient-to-r from-teal-600 to-emerald-500 dark:from-teal-400 dark:to-champagne">Sona</span>
+                            </h1>
+                            <p id="hero-tagline" class="mt-4 text-sm sm:text-base font-semibold text-teal-700 dark:text-teal-400 leading-relaxed max-w-2xl mx-auto lg:mx-0">
+                                Head of the Department (Dental Technology), City Medical Institute, Khulna | Ex-Lecturer | Joint Secretary (Central) &amp; President (Khulna), Bangladesh Dental Health Society | Founder, Dental Care &amp; Cure Center
+                            </p>
+                        </div>
+
+                        <!-- Role Badges -->
+                        <div class="flex flex-wrap justify-center lg:justify-start gap-2 pt-1">
+                            <span class="px-3 py-1 rounded-full bg-teal-500/10 border border-teal-500/20 text-teal-700 dark:text-teal-300 text-xs font-semibold">Head of Department • Dental Technology</span>
+                            <span class="px-3 py-1 rounded-full bg-amber-500/10 border border-amber-500/20 text-amber-700 dark:text-champagne text-xs font-semibold">Ex-Lecturer</span>
+                            <span class="px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-emerald-700 dark:text-emerald-300 text-xs font-semibold">Rotatory Advance Endodontics</span>
+                            <span class="px-3 py-1 rounded-full bg-slate-500/10 border border-slate-500/20 text-slate-700 dark:text-zinc-300 text-xs font-semibold">BDHS Central &amp; Khulna Leader</span>
+                        </div>
+
+                        <!-- CTAs -->
+                        <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3.5 pt-2">
+                            <a href="#contact" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-xl bg-teal-600 hover:bg-teal-500 text-white font-semibold text-sm shadow-glow-teal transition-all">
+                                <i data-lucide="calendar-check" class="w-4 h-4"></i> Book Appointment
+                            </a>
+                            <a href="#expertise" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-xl bg-white dark:bg-zinc-900 border border-slate-300 dark:border-white/15 hover:border-teal-500 dark:hover:border-teal-400 text-slate-800 dark:text-zinc-100 font-semibold text-sm transition-all">
+                                Skills &amp; Surgical Assist <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                            </a>
+                        </div>
+
+                        <!-- Animated Stat Counters -->
+                        <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-8 border-t border-slate-200 dark:border-white/10">
+                            <div class="p-4 rounded-2xl bg-white/70 dark:bg-zinc-900/60 border border-slate-200/70 dark:border-white/10">
+                                <div class="text-2xl font-extrabold text-slate-900 dark:text-white"><span class="counter" data-target="14">0</span>+</div>
+                                <div class="text-[11px] font-medium text-slate-500 dark:text-zinc-400 mt-1">Years Experience</div>
+                            </div>
+                            <div class="p-4 rounded-2xl bg-white/70 dark:bg-zinc-900/60 border border-slate-200/70 dark:border-white/10">
+                                <div class="text-2xl font-extrabold text-teal-600 dark:text-teal-400"><span class="counter" data-target="4">0</span></div>
+                                <div class="text-[11px] font-medium text-slate-500 dark:text-zinc-400 mt-1">Major Oral Surgeries Assisted</div>
+                            </div>
+                            <div class="p-4 rounded-2xl bg-white/70 dark:bg-zinc-900/60 border border-slate-200/70 dark:border-white/10">
+                                <div class="text-2xl font-extrabold text-amber-600 dark:text-champagne"><span class="counter" data-target="2">0</span>+</div>
+                                <div class="text-[11px] font-medium text-slate-500 dark:text-zinc-400 mt-1">National Leadership Roles</div>
+                            </div>
+                            <div class="p-4 rounded-2xl bg-white/70 dark:bg-zinc-900/60 border border-slate-200/70 dark:border-white/10">
+                                <div class="text-2xl font-extrabold text-emerald-600 dark:text-emerald-400"><span class="counter" data-target="1000">0</span>+</div>
+                                <div class="text-[11px] font-medium text-slate-500 dark:text-zinc-400 mt-1">Smiles Transformed</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right Portrait Card -->
+                    <div class="lg:col-span-5 flex justify-center lg:justify-end">
+                        <div class="relative w-full max-w-md">
+                            <div class="absolute -inset-1.5 rounded-3xl bg-gradient-to-tr from-teal-500/40 via-transparent to-champagne/40 blur-lg opacity-75"></div>
+                            <div class="relative rounded-3xl bg-white dark:bg-zinc-900 border border-slate-200/80 dark:border-white/10 p-4 shadow-luxury">
+                                <div class="aspect-[4/3.6] rounded-2xl overflow-hidden bg-slate-900 relative">
+                                    <img
+                                        id="hero-profile-img"
+                                        src="1000124357.png"
+                                        alt="Md. Shahab Uddin Sona at Dental Care & Cure Center"
+                                        class="w-full h-full object-cover object-top"
+                                    >
+                                    <div class="absolute inset-x-0 bottom-0 p-4 bg-gradient-to-t from-black/85 via-black/40 to-transparent">
+                                        <span class="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-champagne">
+                                            <i data-lucide="award" class="w-3.5 h-3.5"></i> Smile is your Best Assets
+                                        </span>
+                                        <p class="text-white font-semibold text-sm mt-0.5">Dental Care &amp; Cure Center</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-center justify-between pt-4 px-1">
+                                    <div>
+                                        <p class="text-[11px] uppercase tracking-wider text-slate-500 dark:text-zinc-400 font-semibold">Visiting Hours (Daily)</p>
+                                        <p id="hero-hours-preview" class="text-xs sm:text-sm font-bold text-slate-900 dark:text-white mt-0.5">10:00 AM – 1:00 PM &amp; 5:00 PM – 9:00 PM</p>
+                                    </div>
+                                    <span class="shrink-0 inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-emerald-500/15 text-emerald-600 dark:text-emerald-400 text-xs font-semibold">
+                                        <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span> Active
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================== -->
+        <!-- 3. ABOUT & ACADEMIC LEADERSHIP             -->
+        <!-- ========================================== -->
+        <section id="about" class="py-20 sm:py-28 border-t border-slate-200/80 dark:border-white/5 bg-white dark:bg-zinc-950/60">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+                    <div class="lg:col-span-5 reveal space-y-5">
+                        <span class="text-xs font-bold uppercase tracking-widest text-teal-600 dark:text-teal-400">About &amp; Credentials</span>
+                        <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-900 dark:text-white leading-tight">
+                            Academic Stewardship, <span class="font-serif italic font-semibold text-teal-600 dark:text-champagne">Clinical Mastery</span> &amp; Vision.
+                        </h2>
+                        <p class="text-slate-600 dark:text-zinc-400 leading-relaxed">
+                            Serving as <strong class="text-slate-900 dark:text-white">Head of the Department (Dental Technology), City Medical Institute, Khulna</strong>, Md. Shahab Uddin Sona leads curriculum execution, laboratory standards, and student mentorship while practicing for 14+ years at <strong class="text-slate-900 dark:text-white">Dental Care &amp; Cure Center</strong>.
+                        </p>
+                        <p class="text-slate-600 dark:text-zinc-400 leading-relaxed">
+                            As an <strong class="text-slate-900 dark:text-white">Ex-Lecturer</strong> and certified practitioner in <strong class="text-slate-900 dark:text-white">Rotatory Advance Endodontics by Great Endo</strong>, he bridges academic rigor with modern restorative dentistry.
+                        </p>
+                    </div>
+
+                    <div class="lg:col-span-7 reveal space-y-5">
+                        <!-- New HOD Role Card -->
+                        <div class="luxury-card p-6 rounded-2xl bg-gradient-to-br from-teal-50 to-white dark:from-teal-950/40 dark:to-zinc-900 border border-teal-500/40 flex items-start gap-4">
+                            <div class="w-12 h-12 rounded-xl bg-teal-600 text-white flex items-center justify-center shrink-0 shadow-glow-teal">
+                                <i data-lucide="building-2" class="w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <span class="text-xs font-bold uppercase tracking-wider text-teal-700 dark:text-teal-400">Current Academic Leadership</span>
+                                <h3 class="text-xl font-bold text-slate-900 dark:text-white mt-0.5">Head of the Department (Dental Technology), City Medical Institute, Khulna</h3>
+                                <p class="text-sm text-slate-600 dark:text-zinc-400 mt-1.5 leading-relaxed">
+                                    Leading departmental instruction, practical lab supervision, clinical ethics, and BTEB-aligned academic excellence.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Ex-Lecturer Card -->
+                        <div class="luxury-card p-6 rounded-2xl bg-slate-50 dark:bg-zinc-900 border border-champagne/40 dark:border-champagne/30 flex items-start gap-4">
+                            <div class="w-12 h-12 rounded-xl bg-champagne/15 text-amber-700 dark:text-champagne flex items-center justify-center shrink-0">
+                                <i data-lucide="presentation" class="w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <span class="text-xs font-bold uppercase tracking-wider text-amber-700 dark:text-champagne">Teaching Legacy</span>
+                                <h3 class="text-xl font-bold text-slate-900 dark:text-white mt-0.5">Ex-Lecturer</h3>
+                                <p class="text-sm text-slate-600 dark:text-zinc-400 mt-1.5 leading-relaxed">
+                                    Former Lecturer mentoring dental technology students in clinical precision, core dental sciences, and endodontics.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Diploma Card -->
+                        <div class="luxury-card p-6 rounded-2xl bg-slate-50 dark:bg-zinc-900 border border-slate-200/80 dark:border-white/10 flex items-start gap-4">
+                            <div class="w-12 h-12 rounded-xl bg-teal-500/15 text-teal-600 dark:text-teal-400 flex items-center justify-center shrink-0">
+                                <i data-lucide="graduation-cap" class="w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <span class="text-xs font-bold uppercase tracking-wider text-teal-600 dark:text-teal-400">2006–2007 Session • 3-Year Program</span>
+                                <h3 class="text-lg font-bold text-slate-900 dark:text-white mt-0.5">Diploma in Dental Technology</h3>
+                                <p class="text-sm text-slate-600 dark:text-zinc-400 mt-1.5">
+                                    Bangladesh Technical Education Board (BTEB), Dhaka.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- KMCH Training Card -->
+                        <div class="luxury-card p-6 rounded-2xl bg-slate-50 dark:bg-zinc-900 border border-slate-200/80 dark:border-white/10 flex items-start gap-4">
+                            <div class="w-12 h-12 rounded-xl bg-emerald-500/15 text-emerald-600 dark:text-emerald-400 flex items-center justify-center shrink-0">
+                                <i data-lucide="hospital" class="w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <span class="text-xs font-bold uppercase tracking-wider text-emerald-600 dark:text-emerald-400">Clinical Field Training</span>
+                                <h3 class="text-lg font-bold text-slate-900 dark:text-white mt-0.5">Khulna Medical College Hospital (Dental Department)</h3>
+                                <p class="text-sm text-slate-600 dark:text-zinc-400 mt-1.5">
+                                    Hands-on hospital diagnostics, emergency dental care exposure, and multidisciplinary patient workflows.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================== -->
+        <!-- 4. EXPERTISE, SKILLS & SURGICAL ASSIST     -->
+        <!-- ========================================== -->
+        <section id="expertise" class="py-20 sm:py-28 border-t border-slate-200/80 dark:border-white/5">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-3xl mx-auto mb-10 reveal">
+                    <span class="text-xs font-bold uppercase tracking-widest text-teal-600 dark:text-teal-400">Capabilities &amp; Assistance</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-900 dark:text-white mt-2">
+                        Clinical Expertise, Skills &amp; Surgical Assist
+                    </h2>
+                    <p class="text-slate-600 dark:text-zinc-400 mt-3">
+                        Explore core clinical care, rotary endodontics, digital systems, and surgical assistance under Dr. Ruhul Amin Gazi.
+                    </p>
+                </div>
+
+                <!-- Interactive Filter Tabs -->
+                <div class="flex flex-wrap justify-center gap-2.5 mb-12 reveal" role="tablist">
+                    <button onclick="filterSkills('all')" id="tab-all" class="skill-tab px-5 py-2.5 rounded-xl text-sm font-semibold transition-all bg-slate-900 dark:bg-white text-white dark:text-obsidian shadow-md">All</button>
+                    <button onclick="filterSkills('clinical')" id="tab-clinical" class="skill-tab px-5 py-2.5 rounded-xl text-sm font-semibold transition-all bg-slate-200/70 dark:bg-zinc-900 text-slate-700 dark:text-zinc-300 hover:bg-slate-300/70 dark:hover:bg-zinc-800">Clinical</button>
+                    <button onclick="filterSkills('endodontics')" id="tab-endodontics" class="skill-tab px-5 py-2.5 rounded-xl text-sm font-semibold transition-all bg-slate-200/70 dark:bg-zinc-900 text-slate-700 dark:text-zinc-300 hover:bg-slate-300/70 dark:hover:bg-zinc-800">Endodontics</button>
+                    <button onclick="filterSkills('assistance')" id="tab-assistance" class="skill-tab px-5 py-2.5 rounded-xl text-sm font-semibold transition-all bg-slate-200/70 dark:bg-zinc-900 text-slate-700 dark:text-zinc-300 hover:bg-slate-300/70 dark:hover:bg-zinc-800">Assistance &amp; Surgery</button>
+                    <button onclick="filterSkills('digital')" id="tab-digital" class="skill-tab px-5 py-2.5 rounded-xl text-sm font-semibold transition-all bg-slate-200/70 dark:bg-zinc-900 text-slate-700 dark:text-zinc-300 hover:bg-slate-300/70 dark:hover:bg-zinc-800">Digital &amp; Tech</button>
+                </div>
+
+                <!-- Skills Grid -->
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 reveal">
+                    <!-- Featured Endodontics -->
+                    <div data-category="endodontics" class="skill-card luxury-card p-6 rounded-2xl bg-gradient-to-br from-teal-50 to-white dark:from-teal-950/40 dark:to-zinc-900 border border-teal-500/40 shadow-sm md:col-span-2 lg:col-span-2">
+                        <div class="flex items-start justify-between gap-4">
+                            <div class="w-12 h-12 rounded-xl bg-teal-600 text-white flex items-center justify-center shadow-glow-teal shrink-0">
+                                <i data-lucide="award" class="w-6 h-6"></i>
+                            </div>
+                            <span class="px-3 py-1 rounded-full bg-teal-500/15 text-teal-700 dark:text-teal-300 text-xs font-bold uppercase tracking-wider">Featured Training</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 dark:text-white mt-4">Training in Rotatory Advance Endodontics by Great Endo</h3>
+                        <p class="text-sm text-slate-600 dark:text-zinc-400 mt-2 leading-relaxed">
+                            Specialized hands-on clinical certification in modern rotary endodontic instrumentation, biomechanical canal preparation, and precision root canal therapy.
+                        </p>
+                    </div>
+
+                    <!-- RCT -->
+                    <div data-category="endodontics" class="skill-card luxury-card p-6 rounded-2xl bg-white dark:bg-zinc-900 border border-slate-200/80 dark:border-white/10">
+                        <div class="w-11 h-11 rounded-xl bg-teal-500/15 text-teal-600 dark:text-teal-400 flex items-center justify-center mb-4">
+                            <i data-lucide="activity" class="w-5 h-5"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-slate-900 dark:text-white">Root Canal Therapy (RCT)</h3>
+                        <p class="text-sm text-slate-600 dark:text-zinc-400 mt-2">Pain-focused endodontic treatment preserving natural tooth structure.</p>
+                    </div>
+
+                    <!-- RVG X-rays -->
+                    <div data-category="clinical" class="skill-card luxury-card p-6 rounded-2xl bg-white dark:bg-zinc-900 border border-slate-200/80 dark:border-white/10">
+                        <div class="w-11 h-11 rounded-xl bg-teal-500/15 text-teal-600 dark:text-teal-400 flex items-center justify-center mb-4">
+                            <i data-lucide="scan-line" class="w-5 h-5"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-slate-900 dark:text-white">Digital RVG X-rays</h3>
+                        <p class="text-sm text-slate-600 dark:text-zinc-400 mt-2">Instant, low-radiation digital imaging for precise root and bone diagnostics.</p>
+                    </div>
+
+                    <!-- Scaling -->
+                    <div data-category="clinical" class="skill-card luxury-card p-6 rounded-2xl bg-white dark:bg-zinc-900 border border-slate-200/80 dark:border-white/10">
+                        <div class="w-11 h-11 rounded-xl bg-teal-500/15 text-teal-600 dark:text-teal-400 flex items-center justify-center mb-4">
+                            <i data-lucide="sparkles" class="w-5 h-5"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-slate-900 dark:text-white">Scaling &amp; Polishing</h3>
+                        <p class="text-sm text-slate-600 dark:text-zinc-400 mt-2">Ultrasonic plaque and tartar removal for long-term periodontal health.</p>
+                    </div>
+
+                    <!-- Composite & Prosthodontics -->
+                    <div data-category="clinical" class="skill-card luxury-card p-6 rounded-2xl bg-white dark:bg-zinc-900 border border-slate-200/80 dark:border-white/10">
+                        <div class="w-11 h-11 rounded-xl bg-teal-500/15 text-teal-600 dark:text-teal-400 flex items-center justify-center mb-4">
+                            <i data-lucide="smile" class="w-5 h-5"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-slate-900 dark:text-white">Composite Restorations, Prosthodontics &amp; Smile Makeovers</h3>
+                        <p class="text-sm text-slate-600 dark:text-zinc-400 mt-2">Aesthetic shade-matched fillings, crowns, bridges, and dentures.</p>
+                    </div>
+
+                    <!-- Digital Clinic App -->
+                    <div data-category="digital" class="skill-card luxury-card p-6 rounded-2xl bg-white dark:bg-zinc-900 border border-slate-200/80 dark:border-white/10">
+                        <div class="w-11 h-11 rounded-xl bg-cyan-500/15 text-cyan-600 dark:text-cyan-400 flex items-center justify-center mb-4">
+                            <i data-lucide="laptop" class="w-5 h-5"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-slate-900 dark:text-white">Digital Clinic Management Web App</h3>
+                        <p class="text-sm text-slate-600 dark:text-zinc-400 mt-2">Responsive web systems built for streamlined clinic operations and patient care.</p>
+                    </div>
+
+                    <!-- Supabase / Sheets -->
+                    <div data-category="digital" class="skill-card luxury-card p-6 rounded-2xl bg-white dark:bg-zinc-900 border border-slate-200/80 dark:border-white/10">
+                        <div class="w-11 h-11 rounded-xl bg-emerald-500/15 text-emerald-600 dark:text-emerald-400 flex items-center justify-center mb-4">
+                            <i data-lucide="database" class="w-5 h-5"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-slate-900 dark:text-white">Supabase &amp; Google Sheets Systems</h3>
+                        <p class="text-sm text-slate-600 dark:text-zinc-400 mt-2">Automated patient record tracking, cloud backups, and free-hosted data flows.</p>
+                    </div>
+
+                    <!-- Graphic Design -->
+                    <div data-category="digital" class="skill-card luxury-card p-6 rounded-2xl bg-white dark:bg-zinc-900 border border-slate-200/80 dark:border-white/10">
+                        <div class="w-11 h-11 rounded-xl bg-amber-500/15 text-amber-600 dark:text-champagne flex items-center justify-center mb-4">
+                            <i data-lucide="palette" class="w-5 h-5"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-slate-900 dark:text-white">Graphic Design &amp; Branding</h3>
+                        <p class="text-sm text-slate-600 dark:text-zinc-400 mt-2">Visual identities, digital media graphics, and clinic branding assets.</p>
+                    </div>
+                </div>
+
+                <!-- Integrated Surgical Assistance & 4 Operations Block (Inside Expertise) -->
+                <div data-category="assistance" class="skill-card mt-10 rounded-3xl bg-white dark:bg-zinc-900 border border-champagne/40 dark:border-champagne/30 p-6 sm:p-8 shadow-sm">
+                    <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 pb-6 border-b border-slate-200 dark:border-white/10">
+                        <div>
+                            <span class="text-xs font-bold uppercase tracking-widest text-amber-600 dark:text-champagne">Surgical Assistance &amp; Mentorship</span>
+                            <h3 class="text-2xl font-extrabold text-slate-900 dark:text-white mt-1">
+                                4 Major Oral Surgical Operations Assisted
+                            </h3>
+                            <p class="text-sm text-slate-600 dark:text-zinc-400 mt-1">
+                                Participated in <strong class="text-slate-900 dark:text-white">4 major oral surgical operations</strong> under the mentorship of <strong class="text-teal-700 dark:text-teal-400">Dr. Ruhul Amin Gazi</strong>.
+                            </p>
+                        </div>
+                        <span class="self-start lg:self-center px-4 py-1.5 rounded-full bg-amber-500/15 text-amber-700 dark:text-champagne text-xs font-bold uppercase tracking-wider shrink-0">
+                            4 Cases Completed
+                        </span>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 pt-6">
+                        <div class="p-4 rounded-2xl bg-slate-50 dark:bg-zinc-950/70 border border-slate-200/80 dark:border-white/10">
+                            <span class="text-[11px] font-mono font-bold text-teal-600 dark:text-teal-400">CASE 01</span>
+                            <h4 class="text-sm font-bold text-slate-900 dark:text-white mt-1">Mandibular Jaw Cancer Case</h4>
+                            <p class="text-xs text-slate-600 dark:text-zinc-400 mt-1">Surgical assistance &amp; clinical support under Dr. Ruhul Amin Gazi.</p>
+                        </div>
+                        <div class="p-4 rounded-2xl bg-slate-50 dark:bg-zinc-950/70 border border-slate-200/80 dark:border-white/10">
+                            <span class="text-[11px] font-mono font-bold text-teal-600 dark:text-teal-400">CASE 02</span>
+                            <h4 class="text-sm font-bold text-slate-900 dark:text-white mt-1">Odontogenic Keratocyst Case</h4>
+                            <p class="text-xs text-slate-600 dark:text-zinc-400 mt-1">Maxillofacial cyst enucleation assistance &amp; sterile workflow.</p>
+                        </div>
+                        <div class="p-4 rounded-2xl bg-slate-50 dark:bg-zinc-950/70 border border-slate-200/80 dark:border-white/10">
+                            <span class="text-[11px] font-mono font-bold text-amber-600 dark:text-champagne">CASE 03</span>
+                            <h4 class="text-sm font-bold text-slate-900 dark:text-white mt-1">Complex Oral Surgery</h4>
+                            <p class="text-xs text-slate-600 dark:text-zinc-400 mt-1">Operative support &amp; instrumentation coordination.</p>
+                        </div>
+                        <div class="p-4 rounded-2xl bg-slate-50 dark:bg-zinc-950/70 border border-slate-200/80 dark:border-white/10">
+                            <span class="text-[11px] font-mono font-bold text-amber-600 dark:text-champagne">CASE 04</span>
+                            <h4 class="text-sm font-bold text-slate-900 dark:text-white mt-1">Complex Oral Surgery</h4>
+                            <p class="text-xs text-slate-600 dark:text-zinc-400 mt-1">Advanced surgical mentorship &amp; post-op care protocols.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================== -->
+        <!-- 5. LEADERSHIP & SOCIAL IMPACT              -->
+        <!-- ========================================== -->
+        <section id="leadership" class="py-20 sm:py-28 border-t border-slate-200/80 dark:border-white/5 bg-white dark:bg-zinc-950/60">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-3xl mx-auto mb-12 reveal">
+                    <span class="text-xs font-bold uppercase tracking-widest text-teal-600 dark:text-teal-400">Organizational &amp; Civic Roles</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-900 dark:text-white mt-2">
+                        Leadership &amp; Social Impact
+                    </h2>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 reveal">
+                    <!-- BDHS Spotlight (8 cols) -->
+                    <div class="lg:col-span-8 luxury-card p-8 rounded-3xl bg-gradient-to-br from-slate-900 to-teal-950 text-white border border-teal-500/30 shadow-luxury">
+                        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-champagne/20 text-champagne text-xs font-bold uppercase tracking-wider mb-5">
+                            <i data-lucide="shield-check" class="w-3.5 h-3.5"></i> Sole Representative BTEB Dental Organization
+                        </div>
+                        <h3 class="text-2xl sm:text-3xl font-extrabold tracking-tight">Bangladesh Dental Health Society (BDHS)</h3>
+                        <p class="text-zinc-300 mt-3 leading-relaxed">
+                            Bangladesh Dental Health Society is the <strong class="text-white">sole representative dental organization of the Bangladesh Technical Education Board (BTEB)</strong>.
+                        </p>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-6">
+                            <div class="p-4 rounded-2xl bg-white/10 border border-white/10">
+                                <p class="text-xs uppercase tracking-wider text-teal-300 font-semibold">National Leadership</p>
+                                <p class="text-lg font-bold text-white mt-1">Joint Secretary</p>
+                                <p class="text-xs text-zinc-300 mt-0.5">Central Committee</p>
+                            </div>
+                            <div class="p-4 rounded-2xl bg-white/10 border border-white/10">
+                                <p class="text-xs uppercase tracking-wider text-champagne font-semibold">District Leadership</p>
+                                <p class="text-lg font-bold text-white mt-1">President</p>
+                                <p class="text-xs text-zinc-300 mt-0.5">Khulna District</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Road Safety Movement (4 cols) -->
+                    <div class="lg:col-span-4 luxury-card p-8 rounded-3xl bg-slate-50 dark:bg-zinc-900 border border-slate-200/80 dark:border-white/10 flex flex-col justify-between">
+                        <div>
+                            <div class="w-12 h-12 rounded-xl bg-emerald-500/15 text-emerald-600 dark:text-emerald-400 flex items-center justify-center mb-5">
+                                <i data-lucide="heart-handshake" class="w-6 h-6"></i>
+                            </div>
+                            <span class="text-xs font-bold uppercase tracking-wider text-emerald-600 dark:text-emerald-400">Social Advocacy</span>
+                            <h3 class="text-2xl font-bold text-slate-900 dark:text-white mt-1">Road Safety Movement</h3>
+                            <p class="text-sm text-slate-600 dark:text-zinc-400 mt-3 leading-relaxed">
+                                Serving as <strong class="text-slate-900 dark:text-white">Committee Member, Khulna Metropolitan</strong>—actively championing public safety awareness and civic responsibility.
+                            </p>
+                        </div>
+                        <div class="pt-6 mt-6 border-t border-slate-200 dark:border-white/10 text-xs font-semibold text-slate-500 dark:text-zinc-400">
+                            Khulna Metropolitan • Active Member
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================== -->
+        <!-- 6. DIGITAL MEDIA & PROJECTS                -->
+        <!-- ========================================== -->
+        <section id="media" class="py-20 sm:py-28 border-t border-slate-200/80 dark:border-white/5">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-3xl mx-auto mb-12 reveal">
+                    <span class="text-xs font-bold uppercase tracking-widest text-teal-600 dark:text-teal-400">Creator Ecosystem</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-900 dark:text-white mt-2">
+                        Digital Media &amp; Projects
+                    </h2>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 reveal">
+                    <div class="luxury-card p-6 rounded-2xl bg-white dark:bg-zinc-900 border border-slate-200/80 dark:border-white/10">
+                        <div class="w-11 h-11 rounded-xl bg-red-500/15 text-red-600 dark:text-red-400 flex items-center justify-center mb-4">
+                            <i data-lucide="play-circle" class="w-5 h-5"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-slate-900 dark:text-white">Health Tips with Sona</h3>
+                        <p class="text-sm text-slate-600 dark:text-zinc-400 mt-2">Educational dental awareness &amp; oral hygiene content for the public.</p>
+                    </div>
+                    <div class="luxury-card p-6 rounded-2xl bg-white dark:bg-zinc-900 border border-slate-200/80 dark:border-white/10">
+                        <div class="w-11 h-11 rounded-xl bg-amber-500/15 text-amber-600 dark:text-champagne flex items-center justify-center mb-4">
+                            <i data-lucide="headphones" class="w-5 h-5"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-slate-900 dark:text-white">Talestriva</h3>
+                        <p class="text-sm text-slate-600 dark:text-zinc-400 mt-2">YouTube, Facebook &amp; audiobooks brand delivering compelling narratives.</p>
+                    </div>
+                    <div class="luxury-card p-6 rounded-2xl bg-white dark:bg-zinc-900 border border-slate-200/80 dark:border-white/10">
+                        <div class="w-11 h-11 rounded-xl bg-cyan-500/15 text-cyan-600 dark:text-cyan-400 flex items-center justify-center mb-4">
+                            <i data-lucide="globe" class="w-5 h-5"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-slate-900 dark:text-white">Talestriva Hub</h3>
+                        <p class="text-sm text-slate-600 dark:text-zinc-400 mt-2">Central digital hub connecting storytelling, media, and creative resources.</p>
+                    </div>
+                    <div class="luxury-card p-6 rounded-2xl bg-white dark:bg-zinc-900 border border-teal-500/30">
+                        <div class="w-11 h-11 rounded-xl bg-teal-500/15 text-teal-600 dark:text-teal-400 flex items-center justify-center mb-4">
+                            <i data-lucide="code-2" class="w-5 h-5"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-slate-900 dark:text-white">Dental Care &amp; Cure Center</h3>
+                        <p class="text-sm text-slate-600 dark:text-zinc-400 mt-2">Custom clinic management web platform optimized for modern workflows.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================== -->
+        <!-- 7. CHAMBER & CONTACT / APPOINTMENT         -->
+        <!-- ========================================== -->
+        <section id="contact" class="py-20 sm:py-28 border-t border-slate-200/80 dark:border-white/5 bg-white dark:bg-zinc-950/60">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+                    <div class="lg:col-span-5 reveal space-y-6">
+                        <span class="text-xs font-bold uppercase tracking-widest text-teal-600 dark:text-teal-400">Chamber &amp; Contact</span>
+                        <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-900 dark:text-white">
+                            Dental Care &amp; Cure Center
+                        </h2>
+                        <p class="text-slate-600 dark:text-zinc-400 leading-relaxed">
+                            Book an appointment for rotary endodontics, dental consultations, or connect for academic and leadership collaborations.
+                        </p>
+
+                        <div class="space-y-4">
+                            <div class="p-5 rounded-2xl bg-slate-50 dark:bg-zinc-900 border border-slate-200/80 dark:border-white/10 flex items-start gap-4">
+                                <div class="w-10 h-10 rounded-xl bg-teal-500/15 text-teal-600 dark:text-teal-400 flex items-center justify-center shrink-0">
+                                    <i data-lucide="clock" class="w-5 h-5"></i>
+                                </div>
+                                <div>
+                                    <p class="text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-zinc-400">Visiting Hours (Daily)</p>
+                                    <p id="chamber-hours-display" class="text-sm font-bold text-slate-900 dark:text-white mt-1">10:00 AM – 1:00 PM &amp; 5:00 PM – 9:00 PM</p>
+                                </div>
+                            </div>
+
+                            <div class="p-5 rounded-2xl bg-slate-50 dark:bg-zinc-900 border border-slate-200/80 dark:border-white/10 flex items-start gap-4">
+                                <div class="w-10 h-10 rounded-xl bg-amber-500/15 text-amber-600 dark:text-champagne flex items-center justify-center shrink-0">
+                                    <i data-lucide="map-pin" class="w-5 h-5"></i>
+                                </div>
+                                <div>
+                                    <p class="text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-zinc-400">Chamber Location</p>
+                                    <p id="chamber-location-display" class="text-sm font-bold text-slate-900 dark:text-white mt-1">Shiromoni Bazar, Khanjahan Ali, Khulna</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="lg:col-span-7 reveal">
+                        <form id="appointment-form" class="p-6 sm:p-8 rounded-3xl bg-slate-50 dark:bg-zinc-900 border border-slate-200/80 dark:border-white/10 shadow-sm space-y-5">
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                                <div>
+                                    <label for="patient-name" class="block text-xs font-semibold uppercase tracking-wider text-slate-600 dark:text-zinc-400 mb-2">Full Name</label>
+                                    <input type="text" id="patient-name" required placeholder="Enter your full name" class="w-full px-4 py-3 rounded-xl bg-white dark:bg-zinc-950 border border-slate-200 dark:border-white/10 text-sm focus:outline-none focus:ring-2 focus:ring-teal-500">
+                                </div>
+                                <div>
+                                    <label for="patient-phone" class="block text-xs font-semibold uppercase tracking-wider text-slate-600 dark:text-zinc-400 mb-2">Phone Number</label>
+                                    <input type="tel" id="patient-phone" required placeholder="01XXX-XXXXXX" class="w-full px-4 py-3 rounded-xl bg-white dark:bg-zinc-950 border border-slate-200 dark:border-white/10 text-sm focus:outline-none focus:ring-2 focus:ring-teal-500">
+                                </div>
+                            </div>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                                <div>
+                                    <label for="preferred-time" class="block text-xs font-semibold uppercase tracking-wider text-slate-600 dark:text-zinc-400 mb-2">Preferred Shift</label>
+                                    <select id="preferred-time" class="w-full px-4 py-3 rounded-xl bg-white dark:bg-zinc-950 border border-slate-200 dark:border-white/10 text-sm focus:outline-none focus:ring-2 focus:ring-teal-500">
+                                        <option value="Morning (10:00 AM – 1:00 PM)">Morning (10:00 AM – 1:00 PM)</option>
+                                        <option value="Evening (5:00 PM – 9:00 PM)">Evening (5:00 PM – 9:00 PM)</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label for="service-type" class="block text-xs font-semibold uppercase tracking-wider text-slate-600 dark:text-zinc-400 mb-2">Service</label>
+                                    <select id="service-type" class="w-full px-4 py-3 rounded-xl bg-white dark:bg-zinc-950 border border-slate-200 dark:border-white/10 text-sm focus:outline-none focus:ring-2 focus:ring-teal-500">
+                                        <option value="Rotary Root Canal Therapy">Rotary Root Canal Therapy</option>
+                                        <option value="Digital RVG X-rays">Digital RVG X-rays</option>
+                                        <option value="Scaling & Polishing">Scaling &amp; Polishing</option>
+                                        <option value="Prosthodontics & Smile Makeovers">Prosthodontics &amp; Smile Makeovers</option>
+                                        <option value="General Consultation">General Consultation</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <button type="submit" class="w-full py-3.5 rounded-xl bg-teal-600 hover:bg-teal-500 text-white font-semibold text-sm shadow-glow-teal transition-all inline-flex items-center justify-center gap-2">
+                                <i data-lucide="send" class="w-4 h-4"></i> Submit Appointment Request
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-slate-200/80 dark:border-white/10 py-10 bg-white dark:bg-zinc-950">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-slate-500 dark:text-zinc-400">
+            <p>&copy; 2026 <span id="footer-brand-name" class="font-semibold text-slate-800 dark:text-zinc-200">Md. Shahab Uddin Sona</span>. All rights reserved.</p>
+            <div class="flex items-center gap-5">
+                <a href="#about" class="hover:text-teal-600 dark:hover:text-teal-400">About</a>
+                <a href="#expertise" class="hover:text-teal-600 dark:hover:text-teal-400">Expertise</a>
+                <a href="#leadership" class="hover:text-teal-600 dark:hover:text-teal-400">Leadership</a>
+                <a href="#home" class="hover:text-teal-600 dark:hover:text-teal-400">Top &uarr;</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ========================================== -->
+    <!-- 8. BUILT-IN PASSWORD-PROTECTED ADMIN MODAL -->
+    <!-- ========================================== -->
+    <div id="admin-modal" class="fixed inset-0 z-[100] hidden items-center justify-center p-4 bg-black/70 backdrop-blur-sm">
+        <div class="w-full max-w-lg rounded-3xl bg-white dark:bg-zinc-900 border border-slate-200 dark:border-white/10 shadow-2xl overflow-hidden max-h-[90vh] flex flex-col">
+            <!-- Modal Header -->
+            <div class="flex items-center justify-between px-6 py-4 border-b border-slate-200 dark:border-white/10">
+                <div class="flex items-center gap-2.5">
+                    <i data-lucide="settings" class="w-5 h-5 text-teal-600 dark:text-teal-400"></i>
+                    <h3 class="font-bold text-slate-900 dark:text-white">Admin &amp; Settings</h3>
+                </div>
+                <button id="admin-close-btn" class="p-2 rounded-lg hover:bg-slate-100 dark:hover:bg-zinc-800 text-slate-500">
+                    <i data-lucide="x" class="w-5 h-5"></i>
+                </button>
+            </div>
+
+            <!-- Modal Body (Scrollable) -->
+            <div class="p-6 overflow-y-auto space-y-6">
+                <!-- Login View -->
+                <div id="admin-login-view" class="space-y-4">
+                    <p class="text-sm text-slate-600 dark:text-zinc-400">Enter your admin password to customize the theme, upload a photo, or update profile &amp; chamber details.</p>
+                    <div>
+                        <label for="admin-password-input" class="block text-xs font-semibold uppercase tracking-wider text-slate-500 mb-1.5">Password</label>
+                        <input type="password" id="admin-password-input" placeholder="Enter password (default: sona2026)" class="w-full px-4 py-3 rounded-xl bg-slate-50 dark:bg-zinc-950 border border-slate-200 dark:border-white/10 text-sm focus:outline-none focus:ring-2 focus:ring-teal-500">
+                        <p id="admin-login-error" class="hidden text-xs text-red-500 mt-1.5 font-medium">Incorrect password. Please try again.</p>
+                    </div>
+                    <button id="admin-login-btn" class="w-full py-3 rounded-xl bg-teal-600 hover:bg-teal-500 text-white font-semibold text-sm transition-colors">Unlock Settings</button>
+                </div>
+
+                <!-- Authenticated Editor View -->
+                <div id="admin-editor-view" class="hidden space-y-6">
+                    <!-- Theme Selector -->
+                    <div class="space-y-3">
+                        <h4 class="text-xs font-bold uppercase tracking-wider text-teal-600 dark:text-teal-400">Appearance &amp; Theme</h4>
+                        <div class="grid grid-cols-3 gap-2.5">
+                            <button type="button" data-theme-choice="dark" class="theme-choice-btn p-3 rounded-2xl border text-left transition-all bg-zinc-950 text-white border-zinc-700">
+                                <div class="flex items-center justify-between mb-1.5">
+                                    <i data-lucide="moon" class="w-4 h-4 text-champagne"></i>
+                                    <span class="text-[10px] font-bold uppercase tracking-wider text-champagne">Gold</span>
+                                </div>
+                                <div class="text-xs font-bold">Obsidian Gold</div>
+                                <div class="text-[10px] text-zinc-400">Dark Mode</div>
+                            </button>
+                            <button type="button" data-theme-choice="light" class="theme-choice-btn p-3 rounded-2xl border text-left transition-all bg-white text-slate-900 border-slate-200">
+                                <div class="flex items-center justify-between mb-1.5">
+                                    <i data-lucide="sun" class="w-4 h-4 text-teal-600"></i>
+                                    <span class="text-[10px] font-bold uppercase tracking-wider text-teal-600">Clean</span>
+                                </div>
+                                <div class="text-xs font-bold">Porcelain</div>
+                                <div class="text-[10px] text-slate-500">Light Mode</div>
+                            </button>
+                            <button type="button" data-theme-choice="system" class="theme-choice-btn p-3 rounded-2xl border text-left transition-all bg-slate-100 dark:bg-zinc-800 text-slate-900 dark:text-white border-slate-300 dark:border-zinc-700">
+                                <div class="flex items-center justify-between mb-1.5">
+                                    <i data-lucide="monitor" class="w-4 h-4 text-emerald-500"></i>
+                                    <span class="text-[10px] font-bold uppercase tracking-wider text-emerald-500">Auto</span>
+                                </div>
+                                <div class="text-xs font-bold">System</div>
+                                <div class="text-[10px] text-slate-500 dark:text-zinc-400">Device Match</div>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Photo Upload / URL -->
+                    <div class="space-y-3 pt-4 border-t border-slate-200 dark:border-white/10">
+                        <h4 class="text-xs font-bold uppercase tracking-wider text-teal-600 dark:text-teal-400">Profile Photo</h4>
+                        <div class="flex items-center gap-4">
+                            <img id="admin-photo-preview" src="1000124357.png" alt="Preview" class="w-16 h-16 rounded-xl object-cover border border-slate-200 dark:border-white/10">
+                            <div class="flex-1 space-y-2">
+                                <label class="block text-xs font-medium text-slate-500">Upload from device</label>
+                                <input type="file" id="admin-photo-file" accept="image/*" class="block w-full text-xs text-slate-500 file:mr-3 file:py-1.5 file:px-3 file:rounded-lg file:border-0 file:text-xs file:font-semibold file:bg-teal-600 file:text-white hover:file:bg-teal-500 cursor-pointer">
+                            </div>
+                        </div>
+                        <input type="text" id="admin-photo-url" placeholder="Or paste image URL / filename (e.g. 1000124357.png)" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 dark:bg-zinc-950 border border-slate-200 dark:border-white/10 text-sm">
+                    </div>
+
+                    <!-- Profile Details -->
+                    <div class="space-y-3 pt-4 border-t border-slate-200 dark:border-white/10">
+                        <h4 class="text-xs font-bold uppercase tracking-wider text-teal-600 dark:text-teal-400">Profile &amp; Chamber Info</h4>
+                        <div>
+                            <label class="block text-xs font-medium text-slate-500 mb-1">Display Name</label>
+                            <input type="text" id="admin-name-input" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 dark:bg-zinc-950 border border-slate-200 dark:border-white/10 text-sm">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-medium text-slate-500 mb-1">Tagline / Subtitle</label>
+                            <textarea id="admin-tagline-input" rows="2" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 dark:bg-zinc-950 border border-slate-200 dark:border-white/10 text-sm"></textarea>
+                        </div>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                            <div>
+                                <label class="block text-xs font-medium text-slate-500 mb-1">Visiting Hours</label>
+                                <input type="text" id="admin-hours-input" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 dark:bg-zinc-950 border border-slate-200 dark:border-white/10 text-sm">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-medium text-slate-500 mb-1">Chamber Location</label>
+                                <input type="text" id="admin-location-input" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 dark:bg-zinc-950 border border-slate-200 dark:border-white/10 text-sm">
+                            </div>
+                        </div>
+                        <button id="admin-save-btn" class="w-full py-2.5 rounded-xl bg-teal-600 hover:bg-teal-500 text-white font-semibold text-sm transition-colors">Save Changes</button>
+                    </div>
+
+                    <!-- Change Password -->
+                    <div class="space-y-3 pt-4 border-t border-slate-200 dark:border-white/10">
+                        <h4 class="text-xs font-bold uppercase tracking-wider text-amber-600 dark:text-champagne">Change Admin Password</h4>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                            <input type="password" id="admin-old-pw" placeholder="Old password" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 dark:bg-zinc-950 border border-slate-200 dark:border-white/10 text-sm">
+                            <input type="password" id="admin-new-pw" placeholder="New password" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 dark:bg-zinc-950 border border-slate-200 dark:border-white/10 text-sm">
+                        </div>
+                        <button id="admin-update-pw-btn" class="w-full py-2.5 rounded-xl bg-slate-900 dark:bg-zinc-800 hover:bg-slate-700 text-white font-semibold text-sm transition-colors">Update Password</button>
+                    </div>
+
+                    <!-- Reset & Logout -->
+                    <div class="pt-4 border-t border-slate-200 dark:border-white/10 flex justify-between items-center">
+                        <button id="admin-reset-btn" class="text-xs font-semibold text-red-500 hover:text-red-400">Reset to Defaults</button>
+                        <button id="admin-logout-btn" class="text-xs font-semibold text-slate-500 hover:text-slate-300">Lock &amp; Sign Out</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Custom Toast Notification -->
+    <div id="toast" class="fixed bottom-5 right-5 z-[120] hidden max-w-sm rounded-2xl bg-slate-900 dark:bg-white text-white dark:text-obsidian px-5 py-3.5 shadow-2xl border border-white/10 flex items-center gap-3">
+        <i data-lucide="check-circle-2" class="w-5 h-5 text-emerald-400 dark:text-teal-600 shrink-0"></i>
+        <p id="toast-message" class="text-sm font-medium"></p>
+    </div>
+
+    <!-- ========================================== -->
+    <!-- CONFIGURATION & INTERACTIVE SCRIPT         -->
+    <!-- ========================================== -->
+    <script>
+        /**
+         * DEFAULT_CONFIG — Edit your default photo filename (`1000124357.png`)
+         * or default Admin password (`sona2026`) here if needed.
+         */
+        const DEFAULT_CONFIG = {
+            photoUrl: "1000124357.png",
+            displayName: "Md. Shahab Uddin Sona",
+            tagline: "Head of the Department (Dental Technology), City Medical Institute, Khulna | Ex-Lecturer | Joint Secretary (Central) & President (Khulna), Bangladesh Dental Health Society | Founder, Dental Care & Cure Center",
+            visitingHours: "10:00 AM – 1:00 PM & 5:00 PM – 9:00 PM",
+            chamberLocation: "Shiromoni Bazar, Khanjahan Ali, Khulna",
+            defaultPassword: "sona2026",
+            themeMode: "dark" // 'dark' | 'light' | 'system'
+        };
+
+        const STORAGE_KEY_CONFIG = "sona_portfolio_config_v2";
+        const STORAGE_KEY_PW = "sona_portfolio_admin_pw_v1";
+
+        const FALLBACK_SVG = "data:image/svg+xml;charset=UTF-8," + encodeURIComponent(
+            `<svg xmlns="http://www.w3.org/2000/svg" width="600" height="540" viewBox="0 0 600 540">
+                <defs>
+                    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+                        <stop offset="0%" stop-color="#0f172a"/>
+                        <stop offset="100%" stop-color="#0f766e"/>
+                    </linearGradient>
+                </defs>
+                <rect width="600" height="540" fill="url(#g)"/>
+                <circle cx="300" cy="210" r="78" fill="rgba(255,255,255,0.14)"/>
+                <path d="M165 445 C165 340 435 340 435 445" fill="rgba(255,255,255,0.14)"/>
+                <text x="300" y="495" text-anchor="middle" fill="#e2e8f0" font-family="sans-serif" font-size="22" font-weight="700">Md. Shahab Uddin Sona</text>
+            </svg>`
+        );
+
+        function getConfig() {
+            try {
+                const saved = JSON.parse(localStorage.getItem(STORAGE_KEY_CONFIG));
+                return { ...DEFAULT_CONFIG, ...(saved || {}) };
+            } catch {
+                return { ...DEFAULT_CONFIG };
+            }
+        }
+
+        function saveConfig(nextCfg) {
+            localStorage.setItem(STORAGE_KEY_CONFIG, JSON.stringify(nextCfg));
+        }
+
+        function getPassword() {
+            return localStorage.getItem(STORAGE_KEY_PW) || DEFAULT_CONFIG.defaultPassword;
+        }
+
+        // Theme application ('dark' | 'light' | 'system')
+        const htmlEl = document.documentElement;
+        const themeToggle = document.getElementById("theme-toggle");
+
+        function resolveSystemDark() {
+            return window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+        }
+
+        function applyThemeMode(mode) {
+            const validMode = ["dark", "light", "system"].includes(mode) ? mode : "dark";
+            const shouldBeDark = validMode === "dark" || (validMode === "system" && resolveSystemDark());
+            htmlEl.classList.toggle("dark", shouldBeDark);
+
+            // Update header quick toggle icon
+            themeToggle.innerHTML = `<i data-lucide="${shouldBeDark ? 'sun' : 'moon'}" class="w-4 h-4"></i>`;
+
+            // Highlight active theme choice inside Admin modal
+            document.querySelectorAll(".theme-choice-btn").forEach(btn => {
+                const isSelected = btn.getAttribute("data-theme-choice") === validMode;
+                btn.classList.toggle("ring-2", isSelected);
+                btn.classList.toggle("ring-teal-500", isSelected);
+                btn.classList.toggle("border-teal-500", isSelected);
+            });
+
+            lucide.createIcons();
+        }
+
+        // Listen to OS theme changes when in 'system' mode
+        if (window.matchMedia) {
+            window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", () => {
+                if (getConfig().themeMode === "system") {
+                    applyThemeMode("system");
+                }
+            });
+        }
+
+        function applyConfig(cfg) {
+            document.getElementById("nav-brand-name").textContent = cfg.displayName;
+            document.getElementById("footer-brand-name").textContent = cfg.displayName;
+            document.getElementById("hero-tagline").textContent = cfg.tagline;
+            document.getElementById("hero-hours-preview").textContent = cfg.visitingHours;
+            document.getElementById("chamber-hours-display").textContent = cfg.visitingHours;
+            document.getElementById("chamber-location-display").textContent = cfg.chamberLocation;
+
+            const heroImg = document.getElementById("hero-profile-img");
+            const adminPreview = document.getElementById("admin-photo-preview");
+            heroImg.onerror = () => { heroImg.onerror = null; heroImg.src = FALLBACK_SVG; };
+            adminPreview.onerror = () => { adminPreview.onerror = null; adminPreview.src = FALLBACK_SVG; };
+            heroImg.src = cfg.photoUrl || DEFAULT_CONFIG.photoUrl;
+            adminPreview.src = cfg.photoUrl || DEFAULT_CONFIG.photoUrl;
+
+            const nameParts = cfg.displayName.trim().split(" ");
+            const last = nameParts.pop();
+            const first = nameParts.join(" ");
+            document.getElementById("hero-name").innerHTML = `${first} <span class="font-serif italic font-semibold text-transparent bg-clip-text bg-gradient-to-r from-teal-600 to-emerald-500 dark:from-teal-400 dark:to-champagne">${last}</span>`;
+
+            applyThemeMode(cfg.themeMode);
+        }
+
+        // Toast Helper
+        let toastTimer;
+        function showToast(msg) {
+            const toast = document.getElementById("toast");
+            document.getElementById("toast-message").textContent = msg;
+            toast.classList.remove("hidden");
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => toast.classList.add("hidden"), 4000);
+        }
+
+        // Initialize Icons & Config
+        lucide.createIcons();
+        applyConfig(getConfig());
+
+        // Quick Header Theme Toggle (cycles dark <-> light and saves)
+        themeToggle.addEventListener("click", () => {
+            const cfg = getConfig();
+            const nextMode = htmlEl.classList.contains("dark") ? "light" : "dark";
+            const updated = { ...cfg, themeMode: nextMode };
+            saveConfig(updated);
+            applyThemeMode(nextMode);
+            showToast(`Theme switched to ${nextMode === "dark" ? "Obsidian Gold (Dark)" : "Porcelain (Light)"}.`);
+        });
+
+        // Theme Selector Buttons inside Admin Panel
+        document.querySelectorAll(".theme-choice-btn").forEach(btn => {
+            btn.addEventListener("click", () => {
+                const choice = btn.getAttribute("data-theme-choice");
+                const cfg = getConfig();
+                const updated = { ...cfg, themeMode: choice };
+                saveConfig(updated);
+                applyThemeMode(choice);
+                const labelMap = {
+                    dark: "Obsidian Gold Dark",
+                    light: "Porcelain Clinical Light",
+                    system: "System / Auto"
+                };
+                showToast(`Theme set to ${labelMap[choice]}.`);
+            });
+        });
+
+        // Mobile Menu
+        const mobileBtn = document.getElementById("mobile-menu-btn");
+        const mobileMenu = document.getElementById("mobile-menu");
+        mobileBtn.addEventListener("click", () => mobileMenu.classList.toggle("hidden"));
+        mobileMenu.querySelectorAll("a").forEach(a => a.addEventListener("click", () => mobileMenu.classList.add("hidden")));
+
+        // Scroll Reveal
+        const revealObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add("active");
+                    revealObserver.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.1 });
+        document.querySelectorAll(".reveal").forEach(el => revealObserver.observe(el));
+
+        // Animated Counters
+        const counterObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const el = entry.target;
+                    const target = +el.getAttribute("data-target");
+                    const start = performance.now();
+                    const step = (now) => {
+                        const progress = Math.min((now - start) / 1100, 1);
+                        el.textContent = Math.floor(progress * target).toLocaleString();
+                        if (progress < 1) requestAnimationFrame(step);
+                        else el.textContent = target.toLocaleString();
+                    };
+                    requestAnimationFrame(step);
+                    counterObserver.unobserve(el);
+                }
+            });
+        }, { threshold: 0.5 });
+        document.querySelectorAll(".counter").forEach(c => counterObserver.observe(c));
+
+        // Expertise Filter Tabs (includes 'assistance')
+        function filterSkills(category) {
+            document.querySelectorAll(".skill-tab").forEach(btn => {
+                btn.className = "skill-tab px-5 py-2.5 rounded-xl text-sm font-semibold transition-all bg-slate-200/70 dark:bg-zinc-900 text-slate-700 dark:text-zinc-300 hover:bg-slate-300/70 dark:hover:bg-zinc-800";
+            });
+            document.getElementById("tab-" + category).className = "skill-tab px-5 py-2.5 rounded-xl text-sm font-semibold transition-all bg-slate-900 dark:bg-white text-white dark:text-obsidian shadow-md";
+
+            document.querySelectorAll(".skill-card").forEach(card => {
+                if (category === "all" || card.getAttribute("data-category") === category) {
+                    card.classList.remove("hidden");
+                } else {
+                    card.classList.add("hidden");
+                }
+            });
+        }
+
+        // Appointment Form
+        document.getElementById("appointment-form").addEventListener("submit", (e) => {
+            e.preventDefault();
+            const name = document.getElementById("patient-name").value.trim();
+            const service = document.getElementById("service-type").value;
+            const time = document.getElementById("preferred-time").value;
+            showToast(`Thank you, ${name}. Your request for ${service} (${time}) has been received.`);
+            e.target.reset();
+        });
+
+        // Admin Modal Logic
+        const adminModal = document.getElementById("admin-modal");
+        const loginView = document.getElementById("admin-login-view");
+        const editorView = document.getElementById("admin-editor-view");
+        const pwInput = document.getElementById("admin-password-input");
+        const loginError = document.getElementById("admin-login-error");
+
+        function openAdminModal() {
+            adminModal.classList.remove("hidden");
+            adminModal.classList.add("flex");
+            pwInput.value = "";
+            loginError.classList.add("hidden");
+        }
+        function closeAdminModal() {
+            adminModal.classList.add("hidden");
+            adminModal.classList.remove("flex");
+        }
+        function populateEditor() {
+            const cfg = getConfig();
+            document.getElementById("admin-photo-url").value = cfg.photoUrl;
+            document.getElementById("admin-photo-preview").src = cfg.photoUrl;
+            document.getElementById("admin-name-input").value = cfg.displayName;
+            document.getElementById("admin-tagline-input").value = cfg.tagline;
+            document.getElementById("admin-hours-input").value = cfg.visitingHours;
+            document.getElementById("admin-location-input").value = cfg.chamberLocation;
+            applyThemeMode(cfg.themeMode);
+        }
+
+        document.getElementById("admin-open-btn").addEventListener("click", openAdminModal);
+        document.getElementById("admin-close-btn").addEventListener("click", closeAdminModal);
+        adminModal.addEventListener("click", (e) => { if (e.target === adminModal) closeAdminModal(); });
+
+        document.getElementById("admin-login-btn").addEventListener("click", () => {
+            if (pwInput.value === getPassword()) {
+                loginView.classList.add("hidden");
+                editorView.classList.remove("hidden");
+                populateEditor();
+            } else {
+                loginError.classList.remove("hidden");
+            }
+        });
+
+        // Upload Local Image -> Base64
+        document.getElementById("admin-photo-file").addEventListener("change", (e) => {
+            const file = e.target.files[0];
+            if (!file) return;
+            const reader = new FileReader();
+            reader.onload = (ev) => {
+                document.getElementById("admin-photo-url").value = ev.target.result;
+                document.getElementById("admin-photo-preview").src = ev.target.result;
+                showToast("Photo loaded. Click 'Save Changes' to apply.");
+            };
+            reader.readAsDataURL(file);
+        });
+
+        // Save Profile Changes
+        document.getElementById("admin-save-btn").addEventListener("click", () => {
+            const current = getConfig();
+            const updated = {
+                ...current,
+                photoUrl: document.getElementById("admin-photo-url").value.trim() || DEFAULT_CONFIG.photoUrl,
+                displayName: document.getElementById("admin-name-input").value.trim() || DEFAULT_CONFIG.displayName,
+                tagline: document.getElementById("admin-tagline-input").value.trim() || DEFAULT_CONFIG.tagline,
+                visitingHours: document.getElementById("admin-hours-input").value.trim() || DEFAULT_CONFIG.visitingHours,
+                chamberLocation: document.getElementById("admin-location-input").value.trim() || DEFAULT_CONFIG.chamberLocation,
+            };
+            saveConfig(updated);
+            applyConfig(updated);
+            showToast("Website updated and saved locally!");
+        });
+
+        // Update Password
+        document.getElementById("admin-update-pw-btn").addEventListener("click", () => {
+            const oldPw = document.getElementById("admin-old-pw").value;
+            const newPw = document.getElementById("admin-new-pw").value.trim();
+            if (oldPw !== getPassword()) {
+                showToast("Old password is incorrect.");
+                return;
+            }
+            if (newPw.length < 4) {
+                showToast("New password must be at least 4 characters.");
+                return;
+            }
+            localStorage.setItem(STORAGE_KEY_PW, newPw);
+            document.getElementById("admin-old-pw").value = "";
+            document.getElementById("admin-new-pw").value = "";
+            showToast("Admin password updated successfully!");
+        });
+
+        // Reset to Defaults
+        document.getElementById("admin-reset-btn").addEventListener("click", () => {
+            localStorage.removeItem(STORAGE_KEY_CONFIG);
+            applyConfig(DEFAULT_CONFIG);
+            populateEditor();
+            showToast("Profile reset to default settings.");
+        });
+
+        // Logout
+        document.getElementById("admin-logout-btn").addEventListener("click", () => {
+            editorView.classList.add("hidden");
+            loginView.classList.remove("hidden");
+            closeAdminModal();
+        });
+    </script>
+</body>
+</html>
